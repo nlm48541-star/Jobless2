@@ -2,8 +2,8 @@
   "openrouter_index": 1,
   "gemini_index": 0,
   "openrouter": {
-    "current_index": 1,
-    "last_updated": "2026-12-21T07:11:35.516998"
+    "current_index": 0,
+    "last_updated": "2026-12-21T13:16:39.178974"
   },
   "ollama": {
     "current_index": 0,
@@ -11,10 +11,10 @@
   },
   "gemini_text": {
     "current_index": 0,
-    "last_updated": "2026-12-21T07:11:36.046351"
+    "last_updated": "2026-12-21T13:16:39.781866"
   },
   "groq": {
     "current_index": 0,
-    "last_updated": "2026-12-21T07:11:37.232154"
+    "last_updated": "2026-12-21T13:16:41.251159"
   }
 }
